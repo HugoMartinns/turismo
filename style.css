@@ -1,0 +1,97 @@
+*:root{
+    font-family: "open sans", sans-serif;
+}
+
+body{
+    background-color: #d4cfb2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#busan p:first-of-type {
+    font-size: 14px;
+    color: #E1624F;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 8px;
+    
+}
+h1{
+    color: #1B1B1B;
+
+}
+img{
+   border-radius: 26px;
+}
+#busan p{
+    color: #333333;
+    font-weight: 340%;
+    font-size: 14px;
+}
+#destino p:first-of-type{
+    font-size: 14px;
+    color: #E1624F;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 8px;
+}
+h2{
+    color: #1B1B1B;
+}
+#destino p{
+    color: #333333;
+    font-weight: 340%;
+    font-size: 14px;
+}
+h3{
+    color: #1B1B1B;
+}
+#templohaedong p:first-of-type {
+    color: #333333;
+    font-weight: 340;
+    font-size: 14px;      
+}
+section#templohaedong p{
+    color: #333333; 
+    font-size: 14px;
+    font-weight: bold;
+}
+ul{
+    color:#0C51A7 ;
+    font-size: 16px;
+    font-weight: 700;
+}
+#beomeo-sa p:first-of-type {
+    color: #333333;
+    font-weight: 340;
+    font-size: 14px;      
+}
+section#beomeo-sa p{
+    color: #333333; 
+    font-size: 14px;
+    font-weight: bold;
+}
+#parqueyoungdusan p:first-of-type {
+    color: #333333;
+    font-weight: 340;
+    font-size: 14px; 
+}
+section#parqueyoungdusan p{
+    color: #333333; 
+    font-size: 16px;
+    font-weight: bold;
+}
+.casais{
+    color: #591B98;
+}
+.familias{
+    color: #E5245E;
+}
+.orcamentos{
+    color: #E95E10;
+}    
+p{
+    color: #333333;
+    font-weight: 340;
+    font-size: 14px; 
+}
